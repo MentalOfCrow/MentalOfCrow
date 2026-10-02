@@ -10,16 +10,11 @@ I build web and mobile applications from interface to deployment, with particula
 
 <div align="center">
 
-### Help me grow this portfolio ⭐
+### Current focus
 
-I’d genuinely value your feedback. Take a look at my developer portfolio and tell me what you think. If you enjoy it, starring the repository helps more people discover the project and brings me closer to GitHub’s **Starstruck** achievement.
+🌐 **Full-stack development** &nbsp; · &nbsp; 🛡️ **Cybersecurity** &nbsp; · &nbsp; 🔧 **Network infrastructure**
 
-<a href="https://hugobisserier.com/">
-  <img src="https://img.shields.io/badge/Explore_my_portfolio-hugobisserier.com-0ea5e9?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Explore Hugo Bisserier's developer portfolio" />
-</a>
-<a href="https://github.com/MentalOfCrow/dev-portfolio">
-  <img src="https://badgen.net/github/stars/MentalOfCrow/dev-portfolio?label=Star%20the%20portfolio&amp;color=181717&amp;icon=github&amp;scale=1.5" alt="Star the dev portfolio on GitHub" />
-</a>
+Building reliable applications, strengthening security, and exploring systems from code to deployment.
 
 </div>
 
