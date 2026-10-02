@@ -50,7 +50,7 @@ Building reliable applications, strengthening security, and exploring systems fr
 
 ## Projects
 
-I currently work across **38 repositories: 14 public and 24 private**. Much of my active work remains private, particularly mobile applications, websites, team projects, and repositories containing personal or confidential material. I keep a curated selection public to share experiments, technical explorations, and selected projects.
+I currently work across **39 repositories: 13 public and 26 private**. Much of my active work remains private, particularly mobile applications, websites, team projects, and repositories containing personal or confidential material. I keep a curated selection public to share experiments, technical explorations, and selected projects.
 
 If a private project interests you, [contact me](https://hugobisserier.com/contact). When confidentiality and ownership allow it, I can share a demonstration, selected code excerpts, architecture decisions, or a technical walkthrough so we can compare approaches and improve together.
 
