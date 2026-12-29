@@ -9,8 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/search?type=pullrequests&q=author%3AMentalOfCrow+is%3Apr+is%3Amerged+-user%3AMentalOfCrow"><img src="https://img.shields.io/github/issues-search?query=author%3AMentalOfCrow%20is%3Apr%20is%3Amerged%20-user%3AMentalOfCrow&style=flat-square&label=PRs%20merged%20%28live%29&color=2563eb" alt="Pull requests merged, live count" /></a>
-  <img src="https://img.shields.io/github/followers/MentalOfCrow?style=flat-square&label=Followers&color=2563eb" alt="Followers" />
   <img src="https://komarev.com/ghpvc/?username=MentalOfCrow&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" alt="MentalOfCrow profile views" />
 </p>
 
@@ -69,18 +67,16 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 <summary><strong>Some of the projects I contributed to</strong></summary>
 <br/>
 
-| Project | What it is | Stars | My merged PRs |
-| :-- | :-- | :-: | :-: |
-| **[neilotoole/sq](https://github.com/neilotoole/sq)** | Command-line tool to query databases, CSV and Excel files | <img src="https://img.shields.io/github/stars/neilotoole/sq?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/neilotoole/sq/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
-| **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)** | SQL workspace for MySQL, MariaDB, SQLite and PostgreSQL | <img src="https://img.shields.io/github/stars/TabularisDB/tabularis?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/TabularisDB/tabularis/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
-| **[neomjs/neo](https://github.com/neomjs/neo)** | Multi-threaded JavaScript application engine | <img src="https://img.shields.io/github/stars/neomjs/neo?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/neomjs/neo/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
-| **[JoshuaKGoldberg/create-typescript-app](https://github.com/JoshuaKGoldberg/create-typescript-app)** | TypeScript project template with complete tooling | <img src="https://img.shields.io/github/stars/JoshuaKGoldberg/create-typescript-app?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/JoshuaKGoldberg/create-typescript-app/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
-| **[ormy-go/ormy](https://github.com/ormy-go/ormy)** | ORM library for Go, maintained fork of gorm | <img src="https://img.shields.io/github/stars/ormy-go/ormy?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/ormy-go/ormy/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
-| **[Haseeb-MernStack/commune](https://github.com/Haseeb-MernStack/commune)** | Community platform in one TypeScript monorepo | <img src="https://img.shields.io/github/stars/Haseeb-MernStack/commune?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/Haseeb-MernStack/commune/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
+| Project | What it is | Stars |
+| :-- | :-- | :-: |
+| **[neilotoole/sq](https://github.com/neilotoole/sq)** | Command-line tool to query databases, CSV and Excel files | <img src="https://img.shields.io/github/stars/neilotoole/sq?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
+| **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)** | SQL workspace for MySQL, MariaDB, SQLite and PostgreSQL | <img src="https://img.shields.io/github/stars/TabularisDB/tabularis?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
+| **[neomjs/neo](https://github.com/neomjs/neo)** | Multi-threaded JavaScript application engine | <img src="https://img.shields.io/github/stars/neomjs/neo?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
+| **[JoshuaKGoldberg/create-typescript-app](https://github.com/JoshuaKGoldberg/create-typescript-app)** | TypeScript project template with complete tooling | <img src="https://img.shields.io/github/stars/JoshuaKGoldberg/create-typescript-app?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
+| **[ormy-go/ormy](https://github.com/ormy-go/ormy)** | ORM library for Go, maintained fork of gorm | <img src="https://img.shields.io/github/stars/ormy-go/ormy?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
+| **[Haseeb-MernStack/commune](https://github.com/Haseeb-MernStack/commune)** | Community platform in one TypeScript monorepo | <img src="https://img.shields.io/github/stars/Haseeb-MernStack/commune?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> |
 
 </details>
-
-**[See all my merged pull requests](https://github.com/search?type=pullrequests&q=author%3AMentalOfCrow+is%3Apr+is%3Amerged+-user%3AMentalOfCrow)**
 
 ## Projects
 
