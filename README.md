@@ -2,25 +2,23 @@
   <img src="./assets/profile-banner.svg" alt="Hugo — Full-Stack Development, Cybersecurity and Network Infrastructure" width="100%" />
 </p>
 
+<p align="center"><a href="#about-me"><img src="https://img.shields.io/badge/About-0b1730?style=for-the-badge" alt="About" /></a> <a href="#how-i-can-help"><img src="https://img.shields.io/badge/Help-0b1730?style=for-the-badge" alt="Help" /></a> <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0b1730?style=for-the-badge" alt="Open source" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-0b1730?style=for-the-badge" alt="Projects" /></a> <a href="#technologies"><img src="https://img.shields.io/badge/Stack-0b1730?style=for-the-badge" alt="Stack" /></a> <a href="#lets-build-something"><img src="https://img.shields.io/badge/Contact-0b1730?style=for-the-badge" alt="Contact" /></a></p>
+
+<p align="center">
+  <img src="./assets/counters.svg" alt="125 repositories: 97 public and 28 private. 146 pull requests merged in 59 projects owned by others." width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/search?type=pullrequests&q=author%3AMentalOfCrow+is%3Apr+is%3Amerged+-user%3AMentalOfCrow"><img src="https://img.shields.io/github/issues-search?query=author%3AMentalOfCrow%20is%3Apr%20is%3Amerged%20-user%3AMentalOfCrow&style=flat-square&label=PRs%20merged%20%28live%29&color=2563eb" alt="Pull requests merged, live count" /></a>
+  <img src="https://img.shields.io/github/followers/MentalOfCrow?style=flat-square&label=Followers&color=2563eb" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=MentalOfCrow&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" alt="MentalOfCrow profile views" />
+</p>
+
 ## About me
 
 I'm **Hugo**, a French developer and an incoming fourth-year IT student focused on **full-stack development**, **cybersecurity**, and **network infrastructure**.
 
 I build web and mobile applications from interface to deployment, with particular attention to clean architecture, performance, secure coding, and reliable infrastructure.
-
-<div align="center">
-
-### Current focus
-
-🌐 **Full-stack development** &nbsp; · &nbsp; 🛡️ **Cybersecurity** &nbsp; · &nbsp; 🔧 **Network infrastructure**
-
-Building reliable applications, strengthening security, and exploring systems from code to deployment.
-
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MentalOfCrow&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" alt="MentalOfCrow profile views" />
-</p>
 
 - 📍 Based in France; French is my primary language.
 - 🔐 Interested in application security, systems hardening, and security-by-design.
@@ -28,6 +26,17 @@ Building reliable applications, strengthening security, and exploring systems fr
 - 🐧 Developing deeper expertise in Linux, networking, containers, and infrastructure.
 - 📱 Building full-stack web platforms and cross-platform mobile applications.
 - 🤝 Open to relevant collaborations when my availability and the project scope align.
+
+## How I can help
+
+I like helping people move forward, whether you are starting out or stuck on a real project.
+
+- 🐛 **A bug you can't get past:** show me the error and we can look for the cause together.
+- 💡 **An idea to get off the ground:** I can help you choose a stack and plan the first steps.
+- 🛡️ **A security question:** I can point out common mistakes and how to fix them.
+- 🎓 **Learning to code:** I'm a student too, so I'm glad to share what worked for me.
+
+**[Message me on Discord](#lets-build-something)**, it's the easiest way to reach me.
 
 ## What I build
 
@@ -50,11 +59,15 @@ Building reliable applications, strengthening security, and exploring systems fr
 
 ## Open source
 
+I contribute fixes to projects maintained by other people, from ORMs and command-line tools to web applications.
+
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow+-user%3AMentalOfCrow"><img src="https://img.shields.io/github/issues-search?query=author%3AMentalOfCrow%20is%3Apr%20is%3Amerged%20-user%3AMentalOfCrow&style=for-the-badge&label=Pull%20requests%20merged%20in%20other%20projects&color=2563eb" alt="Pull requests merged in projects I do not own" /></a>
+  <img src="./assets/languages.svg" alt="Merged pull requests by project language: TypeScript 34, Python 27, Go 26, JavaScript 24, Rust 21, others 14" width="100%" />
 </p>
 
-I contribute fixes to projects maintained by other people, from ORMs and command-line tools to web applications. A few of them:
+<details open>
+<summary><strong>Some of the projects I contributed to</strong></summary>
+<br/>
 
 | Project | What it is | Stars | My merged PRs |
 | :-- | :-- | :-: | :-: |
@@ -65,17 +78,31 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 | **[ormy-go/ormy](https://github.com/ormy-go/ormy)** | ORM library for Go, maintained fork of gorm | <img src="https://img.shields.io/github/stars/ormy-go/ormy?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/ormy-go/ormy/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
 | **[Haseeb-MernStack/commune](https://github.com/Haseeb-MernStack/commune)** | Community platform in one TypeScript monorepo | <img src="https://img.shields.io/github/stars/Haseeb-MernStack/commune?style=flat-square&label=%E2%98%85&color=2563eb" alt="Stars" /> | [View](https://github.com/Haseeb-MernStack/commune/pulls?q=is%3Apr+is%3Amerged+author%3AMentalOfCrow) |
 
+</details>
+
+**[See all my merged pull requests](https://github.com/search?type=pullrequests&q=author%3AMentalOfCrow+is%3Apr+is%3Amerged+-user%3AMentalOfCrow)**
+
 ## Projects
 
-Much of my active work remains private, particularly mobile applications, websites, team projects, and repositories containing personal or confidential material. I keep a curated selection public to share experiments, technical explorations, and selected projects.
+I currently work across **125 repositories: 97 public and 28 private**.
+
+| Repositories | Count | What they are |
+| :-- | :-: | :-- |
+| 🍴 Public forks | **85** | Copies of open source projects, used to prepare my contributions |
+| 🌍 My public projects | **12** | Experiments, technical explorations, and selected projects |
+| 🔒 Private | **28** | Mobile applications, websites, team projects, and confidential work |
+
+<sub>Counted in December 2026.</sub>
 
 If a private project interests you, [contact me on Discord](#lets-build-something). When confidentiality and ownership allow it, I can share a demonstration, selected code excerpts, architecture decisions, or a technical walkthrough so we can compare approaches and improve together.
 
 ## Technologies
 
-<p>Each card opens an official tutorial or documentation page.</p>
+Each card opens an official tutorial or documentation page. Click a category to fold it.
 
-### Frontend &amp; web
+<details open>
+<summary><strong>Frontend &amp; web</strong></summary>
+<br/>
 
 <table width="100%">
   <tr>
@@ -98,7 +125,11 @@ If a private project interests you, [contact me on Discord](#lets-build-somethin
   </tr>
 </table>
 
-### Backend, languages &amp; scripting
+</details>
+
+<details open>
+<summary><strong>Backend, languages &amp; scripting</strong></summary>
+<br/>
 
 <table width="100%">
   <tr>
@@ -121,7 +152,11 @@ If a private project interests you, [contact me on Discord](#lets-build-somethin
   </tr>
 </table>
 
-### Mobile, cross-platform &amp; real-time 3D
+</details>
+
+<details open>
+<summary><strong>Mobile, cross-platform &amp; real-time 3D</strong></summary>
+<br/>
 
 <table width="100%">
   <tr>
@@ -132,7 +167,11 @@ If a private project interests you, [contact me on Discord](#lets-build-somethin
   </tr>
 </table>
 
-### Data &amp; backend services
+</details>
+
+<details open>
+<summary><strong>Data &amp; backend services</strong></summary>
+<br/>
 
 <table width="100%">
   <tr>
@@ -149,7 +188,11 @@ If a private project interests you, [contact me on Discord](#lets-build-somethin
   </tr>
 </table>
 
-### Infrastructure, security &amp; delivery
+</details>
+
+<details open>
+<summary><strong>Infrastructure, security &amp; delivery</strong></summary>
+<br/>
 
 <table width="100%">
   <tr>
@@ -166,16 +209,18 @@ If a private project interests you, [contact me on Discord](#lets-build-somethin
   </tr>
 </table>
 
+</details>
+
 ## Let's build something
 
-Have a useful idea, a technical challenge, or a collaboration proposal? Send me a friend request on Discord with a short introduction and a few details about the project.
-
-<p align="left">
-  <a href="https://discord.com/app">
-    <img src="https://img.shields.io/badge/Discord-ramenmakidaki-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Contact ramenmakidaki on Discord" />
-  </a>
+<p align="center">
+  <a href="https://discord.com/app"><img src="./assets/contact.svg" alt="Contact ramenmakidaki on Discord" width="100%" /></a>
 </p>
 
-**Discord username:** `ramenmakidaki`
+Have a useful idea, a technical challenge, or a collaboration proposal? Send me a friend request on Discord with a short introduction and a few details about the project. Copy my username here:
+
+```text
+ramenmakidaki
+```
 
 If I am available and the project is a good fit, let's turn the idea into something real.
