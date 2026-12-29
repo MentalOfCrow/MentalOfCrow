@@ -5,7 +5,13 @@
 <p align="center"><a href="#about-me"><img src="https://img.shields.io/badge/About-0b1730?style=for-the-badge" alt="About" /></a> <a href="#how-i-can-help"><img src="https://img.shields.io/badge/Help-0b1730?style=for-the-badge" alt="Help" /></a> <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0b1730?style=for-the-badge" alt="Open source" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-0b1730?style=for-the-badge" alt="Projects" /></a> <a href="#technologies"><img src="https://img.shields.io/badge/Stack-0b1730?style=for-the-badge" alt="Stack" /></a> <a href="#lets-build-something"><img src="https://img.shields.io/badge/Contact-0b1730?style=for-the-badge" alt="Contact" /></a></p>
 
 <!-- counters:start -->
-X
+<p align="center">
+  <a href="https://github.com/MentalOfCrow?tab=repositories"><img src="./assets/counter-repositories.svg" alt="125 Repositories" width="19%" /></a>
+  <a href="https://github.com/MentalOfCrow?tab=repositories&amp;type=public"><img src="./assets/counter-public.svg" alt="97 Public" width="19%" /></a>
+  <a href="#projects"><img src="./assets/counter-private.svg" alt="28 Private" width="19%" /></a>
+  <picture><img src="./assets/counter-merged.svg" alt="146 PRs merged" width="19%" /></picture>
+  <a href="#open-source"><img src="./assets/counter-projects.svg" alt="59 Projects helped" width="19%" /></a>
+</p>
 <!-- counters:end -->
 
 <p align="center">
@@ -60,7 +66,9 @@ I like helping people move forward, whether you are starting out or stuck on a r
 I contribute fixes to projects maintained by other people, from ORMs and command-line tools to web applications.
 
 <!-- languages:start -->
-X
+<p align="center">
+  <picture><img src="./assets/languages.svg" alt="Merged pull requests by project language: TypeScript 34, Python 27, Go 26, JavaScript 24, Rust 21, Others 14" width="100%" /></picture>
+</p>
 <!-- languages:end -->
 
 <details open>
@@ -81,7 +89,13 @@ X
 ## Projects
 
 <!-- repositories:start -->
-X
+I currently work across **125 repositories: 97 public and 28 private**.
+
+| Repositories | Count | What they are |
+| :-- | :-: | :-- |
+| 🍴 Public forks | **85** | Copies of open source projects, used to prepare my contributions |
+| 🌍 My public projects | **12** | Experiments, technical explorations, and selected projects |
+| 🔒 Private | **28** | Mobile applications, websites, team projects, and confidential work |
 <!-- repositories:end -->
 
 If a private project interests you, [contact me on Discord](#lets-build-something). When confidentiality and ownership allow it, I can share a demonstration, selected code excerpts, architecture decisions, or a technical walkthrough so we can compare approaches and improve together.
