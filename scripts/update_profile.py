@@ -1,4 +1,4 @@
-"""Refresh the profile numbers: counters, language chart and README table.
+"""Refresh the profile numbers: repository counts, merged pull requests and language chart.
 
 GITHUB_TOKEN reads the public numbers. The private repository count needs
 PROFILE_TOKEN; without it, the last value stored in assets/stats.json is kept.
@@ -84,7 +84,7 @@ def fetch_stats(token, profile_token, previous):
     }
 
 
-def svg(width, height, title, style, body, defs=""):
+def svg(width, height, title, style, body):
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="t">
   <title id="t">{title}</title>
   <style>{style}
@@ -93,35 +93,12 @@ def svg(width, height, title, style, body, defs=""):
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b16"/><stop offset="0.55" stop-color="#0b1730"/><stop offset="1" stop-color="#101a36"/></linearGradient>
     <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity="0.055"/></pattern>{defs}
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#93c5fd" stroke-opacity="0.055"/></pattern>
   </defs>
   <rect width="{width}" height="{height}" rx="24" fill="url(#bg)"/>
   <rect width="{width}" height="{height}" rx="24" fill="url(#grid)"/>
 {body}</svg>
 """
-
-
-def counter_svg(value, label):
-    """One tile. Every digit is a strip that rolls down to its value."""
-    row, col, digits = 64, 38, str(value)
-    style, strips = "", ""
-    for k, digit in enumerate(digits):
-        stop = 10 + int(digit)
-        style += (
-            f"\n    .d{k} {{ transform: translateY(-{stop * row}px); animation: r{k} {1.4 + 0.25 * k:.2f}s cubic-bezier(.2,.8,.2,1) both; }}"
-            f"\n    @keyframes r{k} {{ from {{ transform: translateY(0); }} }}"
-        )
-        strips += f'    <g class="d{k}">' + "".join(
-            f'<text x="{col * k + col // 2}" y="{j * row + 53}">{j % 10}</text>' for j in range(stop + 1)
-        ) + "</g>\n"
-    body = (
-        f'  <g transform="translate({125 - col * len(digits) / 2:g} 46)"><g clip-path="url(#win)" {MONO} font-size="60" font-weight="700" fill="#f8fafc" text-anchor="middle">\n'
-        f"{strips}  </g></g>\n"
-        '  <rect x="103" y="122" width="44" height="3" rx="1.5" fill="url(#ac)"/>\n'
-        f'  <text x="125" y="154" {SANS} font-size="17" font-weight="600" letter-spacing="1.2" fill="#7dd3fc" text-anchor="middle">{label.upper()}</text>\n'
-    )
-    clip = f'\n    <clipPath id="win"><rect width="{col * len(digits)}" height="{row}"/></clipPath>'
-    return svg(250, 196, f"{value} {label}", style, body, clip)
 
 
 def chart_rows(languages):
@@ -158,41 +135,21 @@ def fill(readme, name, content):
 
 def render(stats):
     total = stats["public"] + stats["private"]
-    profile = f"https://github.com/{USER}"
-    tiles = [
-        ("repositories", total, "Repositories", f"{profile}?tab=repositories"),
-        ("public", stats["public"], "Public", f"{profile}?tab=repositories&amp;type=public"),
-        ("private", stats["private"], "Private", "#projects"),
-        ("merged", stats["merged"], "PRs merged", None),
-        ("projects", stats["projects"], "Projects helped", "#open-source"),
-    ]
-    cells = []
-    for name, value, label, link in tiles:
-        (ASSETS / f"counter-{name}.svg").write_text(counter_svg(value, label), encoding="utf-8")
-        image = f'<img src="./assets/counter-{name}.svg" alt="{value} {label}" width="19%" />'
-        # GitHub links bare images to their file; <picture> keeps this one unclickable.
-        cells.append(f'<a href="{link}">{image}</a>' if link else f"<picture>{image}</picture>")
-
     rows = chart_rows(stats["languages"])
     (ASSETS / "languages.svg").write_text(languages_svg(rows), encoding="utf-8")
     alt = ", ".join(f"{name} {count}" for name, count in rows)
 
     path = ROOT / "README.md"
     readme = path.read_text(encoding="utf-8")
-    readme = fill(readme, "counters", '<p align="center">\n  ' + "\n  ".join(cells) + "\n</p>")
     readme = fill(
         readme, "languages",
         f'<p align="center">\n  <picture><img src="./assets/languages.svg" alt="Merged pull requests by project language: {alt}" width="100%" /></picture>\n</p>',
     )
     readme = fill(
         readme, "repositories",
-        f"""I currently work across **{total} repositories: {stats['public']} public and {stats['private']} private**.
-
-| Repositories | Count | What they are |
-| :-- | :-: | :-- |
-| 🍴 Public forks | **{stats['forks']}** | Copies of open source projects, used to prepare my contributions |
-| 🌍 My public projects | **{stats['public'] - stats['forks']}** | Experiments, technical explorations, and selected projects |
-| 🔒 Private | **{stats['private']}** | Mobile applications, websites, team projects, and confidential work |""",
+        f"I currently work across **{total} repositories: {stats['public']} public and {stats['private']} private**. "
+        f"Among the public ones, {stats['forks']} are forks I use to contribute to open source and {stats['public'] - stats['forks']} are my own projects. "
+        f"So far, **{stats['merged']} pull requests** have been merged in **{stats['projects']} projects** maintained by other people.",
     )
     path.write_text(readme, encoding="utf-8")
 

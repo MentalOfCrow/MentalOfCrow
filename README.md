@@ -4,16 +4,6 @@
 
 <p align="center"><a href="#about-me"><img src="https://img.shields.io/badge/About-0b1730?style=for-the-badge" alt="About" /></a> <a href="#how-i-can-help"><img src="https://img.shields.io/badge/Help-0b1730?style=for-the-badge" alt="Help" /></a> <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0b1730?style=for-the-badge" alt="Open source" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-0b1730?style=for-the-badge" alt="Projects" /></a> <a href="#technologies"><img src="https://img.shields.io/badge/Stack-0b1730?style=for-the-badge" alt="Stack" /></a> <a href="#lets-build-something"><img src="https://img.shields.io/badge/Contact-0b1730?style=for-the-badge" alt="Contact" /></a></p>
 
-<!-- counters:start -->
-<p align="center">
-  <a href="https://github.com/MentalOfCrow?tab=repositories"><img src="./assets/counter-repositories.svg" alt="125 Repositories" width="19%" /></a>
-  <a href="https://github.com/MentalOfCrow?tab=repositories&amp;type=public"><img src="./assets/counter-public.svg" alt="97 Public" width="19%" /></a>
-  <a href="#projects"><img src="./assets/counter-private.svg" alt="28 Private" width="19%" /></a>
-  <picture><img src="./assets/counter-merged.svg" alt="146 PRs merged" width="19%" /></picture>
-  <a href="#open-source"><img src="./assets/counter-projects.svg" alt="59 Projects helped" width="19%" /></a>
-</p>
-<!-- counters:end -->
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MentalOfCrow&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" alt="MentalOfCrow profile views" />
 </p>
@@ -89,14 +79,10 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 ## Projects
 
 <!-- repositories:start -->
-I currently work across **125 repositories: 97 public and 28 private**.
-
-| Repositories | Count | What they are |
-| :-- | :-: | :-- |
-| 🍴 Public forks | **85** | Copies of open source projects, used to prepare my contributions |
-| 🌍 My public projects | **12** | Experiments, technical explorations, and selected projects |
-| 🔒 Private | **28** | Mobile applications, websites, team projects, and confidential work |
+I currently work across **125 repositories: 97 public and 28 private**. Among the public ones, 85 are forks I use to contribute to open source and 12 are my own projects. So far, **146 pull requests** have been merged in **59 projects** maintained by other people.
 <!-- repositories:end -->
+
+Much of my active work remains private, particularly mobile applications, websites, team projects, and repositories containing personal or confidential material. I keep a curated selection public to share experiments, technical explorations, and selected projects.
 
 If a private project interests you, [contact me on Discord](#lets-build-something). When confidentiality and ownership allow it, I can share a demonstration, selected code excerpts, architecture decisions, or a technical walkthrough so we can compare approaches and improve together.
 
