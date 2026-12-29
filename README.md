@@ -4,9 +4,9 @@
 
 <p align="center"><a href="#about-me"><img src="https://img.shields.io/badge/About-0b1730?style=for-the-badge" alt="About" /></a> <a href="#how-i-can-help"><img src="https://img.shields.io/badge/Help-0b1730?style=for-the-badge" alt="Help" /></a> <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0b1730?style=for-the-badge" alt="Open source" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-0b1730?style=for-the-badge" alt="Projects" /></a> <a href="#technologies"><img src="https://img.shields.io/badge/Stack-0b1730?style=for-the-badge" alt="Stack" /></a> <a href="#lets-build-something"><img src="https://img.shields.io/badge/Contact-0b1730?style=for-the-badge" alt="Contact" /></a></p>
 
-<p align="center">
-  <img src="./assets/counters.svg" alt="125 repositories: 97 public and 28 private. 146 pull requests merged in 59 projects owned by others." width="100%" />
-</p>
+<!-- counters:start -->
+X
+<!-- counters:end -->
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MentalOfCrow&amp;label=Profile%20views&amp;color=2563eb&amp;style=flat-square" alt="MentalOfCrow profile views" />
@@ -59,9 +59,9 @@ I like helping people move forward, whether you are starting out or stuck on a r
 
 I contribute fixes to projects maintained by other people, from ORMs and command-line tools to web applications.
 
-<p align="center">
-  <img src="./assets/languages.svg" alt="Merged pull requests by project language: TypeScript 34, Python 27, Go 26, JavaScript 24, Rust 21, others 14" width="100%" />
-</p>
+<!-- languages:start -->
+X
+<!-- languages:end -->
 
 <details open>
 <summary><strong>Some of the projects I contributed to</strong></summary>
@@ -80,15 +80,9 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 
 ## Projects
 
-I currently work across **125 repositories: 97 public and 28 private**.
-
-| Repositories | Count | What they are |
-| :-- | :-: | :-- |
-| 🍴 Public forks | **85** | Copies of open source projects, used to prepare my contributions |
-| 🌍 My public projects | **12** | Experiments, technical explorations, and selected projects |
-| 🔒 Private | **28** | Mobile applications, websites, team projects, and confidential work |
-
-<sub>Counted in December 2026.</sub>
+<!-- repositories:start -->
+X
+<!-- repositories:end -->
 
 If a private project interests you, [contact me on Discord](#lets-build-something). When confidentiality and ownership allow it, I can share a demonstration, selected code excerpts, architecture decisions, or a technical walkthrough so we can compare approaches and improve together.
 

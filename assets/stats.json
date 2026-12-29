@@ -1,0 +1,20 @@
+{
+  "public": 97,
+  "forks": 85,
+  "private": 28,
+  "merged": 146,
+  "projects": 59,
+  "languages": {
+    "TypeScript": 34,
+    "Python": 27,
+    "Go": 26,
+    "JavaScript": 24,
+    "Rust": 21,
+    "Ruby": 6,
+    "GDScript": 2,
+    "HTML": 2,
+    "Shell": 2,
+    "Java": 1,
+    "ShaderLab": 1
+  }
+}
