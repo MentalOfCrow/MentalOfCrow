@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Hugo — Full-Stack Development, Cybersecurity and Network Infrastructure" width="100%" />
+  <img src="./assets/banner.svg" alt="Hugo — Full-Stack Development, Cybersecurity and Network Infrastructure" width="100%" />
 </p>
 
 <p align="center"><a href="#about-me"><img src="https://img.shields.io/badge/About-0b1730?style=for-the-badge" alt="About" /></a> <a href="#how-i-can-help"><img src="https://img.shields.io/badge/Help-0b1730?style=for-the-badge" alt="Help" /></a> <a href="#open-source"><img src="https://img.shields.io/badge/Open%20source-0b1730?style=for-the-badge" alt="Open source" /></a> <a href="#projects"><img src="https://img.shields.io/badge/Projects-0b1730?style=for-the-badge" alt="Projects" /></a> <a href="#technologies"><img src="https://img.shields.io/badge/Stack-0b1730?style=for-the-badge" alt="Stack" /></a> <a href="#lets-build-something"><img src="https://img.shields.io/badge/Contact-0b1730?style=for-the-badge" alt="Contact" /></a></p>
