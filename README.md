@@ -57,7 +57,7 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 
 <!-- languages:start -->
 <p align="center">
-  <picture><img src="./assets/languages.svg" alt="Merged pull requests by project language: TypeScript 36, Python 27, Go 26, JavaScript 24, Rust 21, Others 14" width="100%" /></picture>
+  <picture><img src="./assets/languages.svg" alt="Merged pull requests by project language: TypeScript 45, Python 28, Go 26, Rust 21, JavaScript 15, Others 14" width="100%" /></picture>
 </p>
 <!-- languages:end -->
 
@@ -79,7 +79,7 @@ I contribute fixes to projects maintained by other people, from ORMs and command
 ## Projects
 
 <!-- repositories:start -->
-I currently work across **125 repositories: 97 public and 28 private**. Among the public ones, 85 are forks I use to contribute to open source and 12 are my own projects. So far, **148 pull requests** have been merged in **59 projects** maintained by other people.
+I currently work across **125 repositories: 97 public and 28 private**. Among the public ones, 85 are forks I use to contribute to open source and 12 are my own projects. So far, **149 pull requests** have been merged in **59 projects** maintained by other people.
 <!-- repositories:end -->
 
 Much of my active work remains private, particularly mobile applications, websites, team projects, and repositories containing personal or confidential material. I keep a curated selection public to share experiments, technical explorations, and selected projects.
